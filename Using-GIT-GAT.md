@@ -11,20 +11,20 @@ The tags correspond to the different tutorials:
 
 Tutorial | Tag 
 --- | ---
-ansible-galaxy | step-1
-tus | step-2
-cvmfs | step-3
-singularity | step-4
-tool-management | step-5
-data-library | step-6
-connect-to-compute-cluster | step-7
-job-destinations | step-8
-pulsar | step-9
-gxadmin | step-10
-monitoring | step-11
-tiaas | step-12
-reports | step-13
-ftp | step-14
+ansible-galaxy | https://github.com/hexylena/git-gat/tree/step-1
+tus | https://github.com/hexylena/git-gat/tree/step-2
+cvmfs | https://github.com/hexylena/git-gat/tree/step-3
+singularity | https://github.com/hexylena/git-gat/tree/step-4
+tool-management | https://github.com/hexylena/git-gat/tree/step-5
+data-library | https://github.com/hexylena/git-gat/tree/step-6
+connect-to-compute-cluster | https://github.com/hexylena/git-gat/tree/step-7
+job-destinations | https://github.com/hexylena/git-gat/tree/step-8
+pulsar | https://github.com/hexylena/git-gat/tree/step-9
+gxadmin | https://github.com/hexylena/git-gat/tree/step-10
+monitoring | https://github.com/hexylena/git-gat/tree/step-11
+tiaas | https://github.com/hexylena/git-gat/tree/step-12
+reports | https://github.com/hexylena/git-gat/tree/step-13
+ftp | https://github.com/hexylena/git-gat/tree/step-14
 
 ## Running
 
